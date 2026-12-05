@@ -18,9 +18,9 @@ The brief wins. If the brief or an existing design system fixes a colour, font o
 
 ## Steps
 
-1. **Read the subject.** Write one sentence each for the product, the audience and the one job of the page. Collect the real content (names, numbers, copy). Where copy is missing, write specific copy that fits this subject. Facts are never invented: no made-up stats, quotes, logos or names. A section with no real content is left out. Done when the three sentences exist and nothing is lorem ipsum.
+1. **Read the subject.** On an existing product, screenshot it as it is first and note what already works; keep its patterns and design system unless the brief says otherwise. Write one sentence each for the product, the audience and the one job of the page. Collect the real content (names, numbers, copy). Where copy is missing, write specific copy that fits this subject. Facts are never invented: no made-up stats, quotes, logos or names. A section with no real content is left out. Done when the three sentences exist and nothing is lorem ipsum.
 
-2. **Get references.** Ask the person for one to three sites or screenshots they like. If they have none, send them to a gallery in inspiration.md. Then propose 4 distinct directions, each as a background hex, an accent hex, a typeface and a one-line reason from the subject, and let them pick. If they said not to ask, pick one and say which. When building from a reference, copy its structure section by section and match it, without "improving" it; take the colours and type from the subject. Done when one direction is chosen.
+2. **Get references.** Ask the person for one to three sites or screenshots they like. If they have none, send them to a gallery in inspiration.md. Then propose 4 distinct directions, each as a background hex, an accent hex, a typeface and a one-line reason from the subject, and let them pick. If they said not to ask, or no one is there to answer, pick the one that fits the subject best and say why. When building from a reference, copy its structure section by section and match it, without "improving" it; take the colours and type from the subject. Done when one direction is chosen.
 
 3. **Write the plan.** Read usability.md and craft.md first. Then, before any code, write the plan into `DESIGN.md` (or the stylesheet's tokens) so every later file follows one system instead of drifting:
    - a screen map: every screen and the one job it does. Anything that isn't that job goes to its own screen, or one clearly labelled step away (a tab, a fold, a details link).
@@ -38,16 +38,16 @@ The brief wins. If the brief or an existing design system fixes a colour, font o
 
 5. **Build greys first.** Get spacing, sizes and grouping right in greys, then add colour where it means something. Every colour, font, radius and spacing value in the code is a named token (a CSS variable). A value the plan lacks goes into the plan first.
 
-6. **Look at the result.** Screenshot every screen at the sizes people use (375px and 1440px unless the product targets one size) with the browser tool. For each screenshot:
+6. **Look at the result.** Screenshot every screen at the sizes people use (375px and 1440px unless the product targets one size) with the browser tool, or with headless Playwright when there's none (`npx playwright screenshot --full-page --viewport-size "1440, 900" URL out.png`). Open each image and look at it: reading the code isn't looking. For each screenshot:
    - compare it with the references, tells.md and the craft floor below;
    - count the jobs on the screen. More than one means clutter, so split it, even when each part looks tidy;
    - the squint test: blurred, the focal point and the groups stay clear;
    - the five-second test: a newcomer can say what the screen is and what to do first;
    - for each element, ask "would anyone miss it?" and remove the ones nobody would.
 
-   Then click through every flow, since a good-looking screen proves nothing about whether it works. Fix every miss in one batch and look again. Done when a round finds nothing, or after three rounds with the report listing what remains. With no browser tool, say the page wasn't checked visually.
+   Then click through every flow, since a good-looking screen proves nothing about whether it works. Fix every miss in one batch and look again. Done when a round finds nothing, or after three rounds with the report listing what remains. If no screenshot could be taken at all, say the page wasn't checked visually.
 
-7. **Report new tells.** If the result used a habit missing from tells.md, something you'd produce for any similar brief, name it in the report and offer to add it.
+7. **Report.** List the screenshots checked, the tells and misses found and fixed, and anything left. If the result used a habit missing from tells.md, something you'd produce for any similar brief, name it and offer to add it. New model versions bring new defaults, so this list only stays useful if it grows.
 
 ## Craft floor
 
