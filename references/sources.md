@@ -146,3 +146,10 @@ Vendor or personal blogs. They're useful for what people who use Claude Code act
 - https://daniliants.com/insights/a-three-step-workflow-for-claude-code-s-design-skill/
 
 Couldn't fetch: Adham Dannaway's "16 UI design rules" (Practical UI author; the page moved and Medium blocks scripts), Frank Chimero's "The Web's Grain" (404).
+
+## Batch 3: how people judge a page at a glance
+
+- Tuch, Presslaber, Stöcklin, Opwis and Bargas-Avila (2012), "The role of visual complexity and prototypicality regarding first impression of websites", International Journal of Human-Computer Studies 70(11). Peer-reviewed, two studies, 119 real sites. High trust. https://research.google/pubs/the-role-of-visual-complexity-and-prototypicality-regarding-first-impression-of-websites-working-towards-understanding-aesthetic-judgments/ and the Google summary https://research.google/blog/users-love-simple-and-familiar-designs-why-websites-need-to-make-a-great-first-impression/
+- Fogg et al. (2002), "How Do People Evaluate a Web Site's Credibility?", Stanford Persuasive Technology Lab with Consumer WebWatch, 2,684 participants. A large study, though old and based on coded comments, so the 46.1% is a share of comments, not of people. https://credibility.stanford.edu/research
+- Von Restorff and serial position effects: classic memory findings, summarised on Laws of UX (secondhand, see above).
+

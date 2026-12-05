@@ -42,6 +42,7 @@ The brief wins. If the brief or an existing design system fixes a colour, font o
    - compare it with the references, tells.md and the craft floor below;
    - count the jobs on the screen. More than one means clutter, so split it, even when each part looks tidy;
    - the squint test: blurred, the focal point and the groups stay clear;
+   - the glance test: at a glance the first screen looks calm and like a familiar site of its kind (people judge looks and trust in under 50ms, see usability.md section 14);
    - the five-second test: a newcomer can say what the screen is and what to do first;
    - for each element, ask "would anyone miss it?" and remove the ones nobody would.
 

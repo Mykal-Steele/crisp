@@ -147,3 +147,11 @@ Pick the form from what the content is:
 4. Every text line under 75 characters; every size, colour and space from the scales.
 5. Click through every flow and read every piece of UI text as a first-time visitor. Check loading, empty and error states.
 6. For each element ask: if it disappeared, would anyone miss it? Remove the ones nobody would.
+
+## 14. How people judge a page before they read it
+
+- The first impression forms in 17 to 50 milliseconds, before anyone reads a word. In Google's study of 119 real sites, pages low in visual complexity and close to what people expect a site of that kind to look like were rated most beautiful. High complexity lowered the rating even on a familiar layout (Tuch et al., 2012). So the first screen wins on calm and familiar structure, and the distinct look comes from type, colour and content, not from an unusual layout.
+- Looks decide trust. In Stanford's study of 2,684 people judging real sites, the design look was the factor mentioned most, in 46.1% of comments, ahead of the information itself (Fogg et al., 2002). A page that looks careless or generic loses credibility before its content is read.
+- The one thing that differs is the one remembered (the isolation, or Von Restorff, effect). That's why a screen gets one focal point: when three things are highlighted, none of them stands out.
+- People remember the first and last items of a list best (serial position effect). Put the most important navigation items and options at the ends, and the least important in the middle.
+
