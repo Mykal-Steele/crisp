@@ -18,16 +18,17 @@ The brief wins. If the brief or an existing design system fixes a colour, font o
 
 ## Steps
 
-1. **Read the subject.** Write one sentence each for the product, the audience and the one job of the page. Collect the real content (names, numbers, copy). Where content is missing, write specific content that fits this subject. Done when the three sentences exist and nothing is lorem ipsum.
+1. **Read the subject.** Write one sentence each for the product, the audience and the one job of the page. Collect the real content (names, numbers, copy). Where copy is missing, write specific copy that fits this subject. Facts are never invented: no made-up stats, quotes, logos or names. A section with no real content is left out. Done when the three sentences exist and nothing is lorem ipsum.
 
-2. **Get references.** Ask the person for one to three sites or screenshots they like. If they have none, send them to a gallery in inspiration.md. Then propose 4 distinct directions, each as a background hex, an accent hex, a typeface and a one-line reason from the subject, and let them pick. If they said not to ask, pick one and say which. Done when one direction is chosen.
+2. **Get references.** Ask the person for one to three sites or screenshots they like. If they have none, send them to a gallery in inspiration.md. Then propose 4 distinct directions, each as a background hex, an accent hex, a typeface and a one-line reason from the subject, and let them pick. If they said not to ask, pick one and say which. When building from a reference, copy its structure section by section and match it, without "improving" it; take the colours and type from the subject. Done when one direction is chosen.
 
-3. **Write the plan.** Read usability.md and craft.md first. Then, before any code, write:
+3. **Write the plan.** Read usability.md and craft.md first. Then, before any code, write the plan into `DESIGN.md` (or the stylesheet's tokens) so every later file follows one system instead of drifting:
    - a screen map: every screen and the one job it does. Anything that isn't that job goes to its own screen, or one clearly labelled step away (a tab, a fold, a details link).
-   - 4 to 6 named colours and how much of the page each covers
+   - 4 to 6 named colour roles (surface, raised surface, text, muted text, accent, danger), built as OKLCH ramps, with which pairs may sit together and how much of the page each covers
    - one or two typefaces with their roles, and a type scale from one ratio (1.2 for dense UI, 1.25 for most product UI, 1.333 for expressive pages)
    - a spacing scale on a 4px base, and a radius scale
-   - one depth method for the whole page (borders, layered shadows, or tonal steps)
+   - one depth method for the whole page (borders, layered shadows from one light source, or tonal steps)
+   - motion: durations, easing, and what never animates
    - an ASCII wireframe of the first screen, and the section order
    - the one element that carries the boldness, with everything around it kept quiet
 
@@ -35,7 +36,7 @@ The brief wins. If the brief or an existing design system fixes a colour, font o
 
 4. **Run the swap test.** For each plan item ask: could another product in the same category use it unchanged? Is it in tells.md? Revise each item that fails and say what changed. Done when every item has passed or been revised.
 
-5. **Build greys first.** Get spacing, sizes and grouping right in greys, then add colour where it means something. Every colour, font, radius and spacing value in the code is a named token (a CSS variable).
+5. **Build greys first.** Get spacing, sizes and grouping right in greys, then add colour where it means something. Every colour, font, radius and spacing value in the code is a named token (a CSS variable). A value the plan lacks goes into the plan first.
 
 6. **Look at the result.** Screenshot every screen at the sizes people use (375px and 1440px unless the product targets one size) with the browser tool. For each screenshot:
    - compare it with the references, tells.md and the craft floor below;
@@ -56,8 +57,9 @@ Check these in step 6, plus `web-interface-guidelines` and `emil-design-eng` if 
 - Headings use `text-wrap: balance`. Numbers that change or line up use `font-variant-numeric: tabular-nums`.
 - Each screen has one focal point and one primary action. The other actions step down in a clear order (secondary quieter, Cancel or Back quietest). Count what asks for attention (bold runs, accent colour, borders, badges, a second filled button) and quiet all but one.
 - Group with space first. Add a border or background only when space can't make the group clear.
+- Dense, never thin: judge a screen by its value divided by the time and space it takes. Huge padding around one item per card wastes space just as clutter does.
 - Waits get feedback: nothing under 1 second, a spinner or skeleton from about 2 to 10 seconds, a progress bar or step count with a rough time past 10 seconds.
 - Every interactive element has hover, `:focus-visible`, active and disabled states. Every data view has loading, empty and error states.
-- Motion answers something the person did, eases out in under about 300ms, and respects `prefers-reduced-motion`. Keyboard and high-frequency actions get no animation.
+- Interaction motion answers something the person did, eases out in under about 300ms, and respects `prefers-reduced-motion`. Keyboard and high-frequency actions get no animation.
 - The layout holds at 375, 768, 1024 and 1440px with no sideways scroll. Touch targets are 44px or larger.
 - UI text is in sentence case. An action keeps one name through its whole flow.
